@@ -1,0 +1,20 @@
+[project]
+name = "6-mlflow"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tymofii Okhrimenko", email = "tymofii.okh@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "dvc[s3]>=3.63.0",
+    "fastai>=2.8.4",
+    "mlflow>=3.3.2",
+    "python-dotenv>=1.2.1",
+]
+
+[dependency-groups]
+dev = [
+    "virtualenv>=20.34.0",
+]
